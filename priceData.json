@@ -2,50 +2,50 @@
     "btc": {
         "bitopro": {
             "img": "static/style/img/bitopro-card-img.png",
-            "percDif": -0.02,
-            "price": 59848.32,
-            "unitDif": -9.75,
+            "percDif": 0.14,
+            "price": 60000.0,
+            "unitDif": 82.07,
             "url": "https://www.bitoex.com/"
         },
         "coinbase": {
             "img": "static/style/img/coinbase-card-img.png",
             "percDif": 0,
-            "price": 59858.07,
+            "price": 59917.93,
             "unitDif": 0,
             "url": "https://www.coinbase.com/"
         },
         "maicoin": {
             "img": "static/style/img/maimax-card-img.png",
-            "percDif": -0.02,
-            "price": 59848.48,
-            "unitDif": -9.59,
+            "percDif": 0.2,
+            "price": 60035.4,
+            "unitDif": 117.47,
             "url": "https://www.maicoin.com/en"
         }
     },
     "eth": {
         "bitopro": {
             "img": "static/style/img/bitopro-card-img.png",
-            "percDif": 0.06,
-            "price": 1654.35,
-            "unitDif": 0.95,
+            "percDif": 0.13,
+            "price": 1656.0,
+            "unitDif": 2.12,
             "url": "https://www.bitoex.com/"
         },
         "coinbase": {
             "img": "static/style/img/coinbase-card-img.png",
             "percDif": 0,
-            "price": 1653.4,
+            "price": 1653.88,
             "unitDif": 0,
             "url": "https://www.coinbase.com/"
         },
         "maicoin": {
             "img": "static/style/img/maimax-card-img.png",
-            "percDif": -0.05,
-            "price": 1652.6,
-            "unitDif": -0.8,
+            "percDif": 0.15,
+            "price": 1656.41,
+            "unitDif": 2.53,
             "url": "https://www.maicoin.com/en"
         }
     },
     "time": {
-        "currentTime": "Nov 29 2026 17:33:03"
+        "currentTime": "Nov 29 2026 23:52:03"
     }
 }
